@@ -1,0 +1,10 @@
+<memory model="dimm">
+	<source>
+		<pagesize unit="KiB">4</pagesize>
+		<nodemask>0</nodemask>
+	</source>
+	<target>
+		<size unit='GiB'>10</size>
+		<node>0</node>
+	</target>
+</memory>
